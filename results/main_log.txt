@@ -1,0 +1,84 @@
+ligands: 225 | structure groups: 220 | conflicting cells dropped: 2
+ligand ('La', 'Nd') seed 0
+ligand ('La', 'Nd') seed 1
+ligand ('La', 'Nd') seed 2
+ligand ('La', 'Gd') seed 0
+ligand ('La', 'Gd') seed 1
+ligand ('La', 'Gd') seed 2
+ligand ('La', 'Lu') seed 0
+ligand ('La', 'Lu') seed 1
+ligand ('La', 'Lu') seed 2
+ligand ('Nd', 'Dy') seed 0
+ligand ('Nd', 'Dy') seed 1
+ligand ('Nd', 'Dy') seed 2
+ligand ('Gd', 'Lu') seed 0
+ligand ('Gd', 'Lu') seed 1
+ligand ('Gd', 'Lu') seed 2
+cluster ('La', 'Nd') seed 0
+cluster ('La', 'Nd') seed 1
+cluster ('La', 'Nd') seed 2
+cluster ('La', 'Gd') seed 0
+cluster ('La', 'Gd') seed 1
+cluster ('La', 'Gd') seed 2
+cluster ('La', 'Lu') seed 0
+cluster ('La', 'Lu') seed 1
+cluster ('La', 'Lu') seed 2
+cluster ('Nd', 'Dy') seed 0
+cluster ('Nd', 'Dy') seed 1
+cluster ('Nd', 'Dy') seed 2
+cluster ('Gd', 'Lu') seed 0
+cluster ('Gd', 'Lu') seed 1
+cluster ('Gd', 'Lu') seed 2
+class ('La', 'Nd') seed 0
+class ('La', 'Nd') seed 1
+class ('La', 'Nd') seed 2
+class ('La', 'Gd') seed 0
+class ('La', 'Gd') seed 1
+class ('La', 'Gd') seed 2
+class ('La', 'Lu') seed 0
+class ('La', 'Lu') seed 1
+class ('La', 'Lu') seed 2
+class ('Nd', 'Dy') seed 0
+class ('Nd', 'Dy') seed 1
+class ('Nd', 'Dy') seed 2
+class ('Gd', 'Lu') seed 0
+class ('Gd', 'Lu') seed 1
+class ('Gd', 'Lu') seed 2
+
+===== split: ligand =====
+  La-Nd n 192  G 0.394  C 0.219  D 0.218  K 0.228  F 0.218
+  La-Gd n 192  G 0.606  C 0.344  D 0.311  K 0.388  F 0.306
+  La-Lu n 173  G 1.109  C 0.694  D 0.576  K 0.658  F 0.536  M1 0.706  M1F 0.477
+  Nd-Dy n 197  G 0.491  C 0.348  D 0.308  K 0.362  F 0.293
+  Gd-Lu n 185  G 0.598  C 0.404  D 0.344  K 0.413  F 0.326
+
+===== split: cluster =====
+  La-Nd n 192  G 0.410  C 0.229  D 0.228  K 0.247  F 0.224
+  La-Gd n 192  G 0.620  C 0.369  D 0.333  K 0.392  F 0.327
+  La-Lu n 173  G 1.155  C 0.754  D 0.675  K 0.796  F 0.631  M1 0.737  M1F 0.556
+  Nd-Dy n 197  G 0.507  C 0.370  D 0.349  K 0.388  F 0.328
+  Gd-Lu n 185  G 0.609  C 0.447  D 0.410  K 0.490  F 0.405
+
+===== split: class =====
+  La-Nd n 192  G 0.432  D 0.232  K 0.338  F 0.238
+  La-Gd n 192  G 0.640  D 0.346  K 0.577  F 0.363
+  La-Lu n 173  G 1.186  D 0.715  K 1.008  F 0.759  M1 0.791  M1F 0.684
+  Nd-Dy n 197  G 0.522  D 0.390  K 0.485  F 0.397
+  Gd-Lu n 185  G 0.630  D 0.470  K 0.589  F 0.515
+
+===== hypotheses (positive difference = second method better) =====
+H1 cluster split, D - F: +0.044 [-0.029, +0.107]
+H2 ligand split, F - M1: -0.170 [-0.277, -0.060]
+   ligand split, F - M1F: +0.060 [+0.018, +0.102]
+   among 169 ligands that have La-Nd: F 0.545  M1 0.719  M1F 0.484
+H3 ligand   90% interval: coverage 0.911, mean width 2.71
+H3 cluster  90% interval: coverage 0.896, mean width 2.97
+H3 class    90% interval: coverage 0.855, mean width 3.44
+
+===== applicability (La-Lu), by nearest training neighbour; pooled over ligand and cluster splits =====
+  cluster sim>=0.0: n  38  G 1.35  C 0.86  D 0.75  K 1.07  F 0.87  M1 0.67  cover 0.76 width 2.91
+  cluster sim>=0.4: n 135  G 1.10  C 0.72  D 0.65  K 0.72  F 0.56  M1 0.76  cover 0.93 width 2.98
+  ligand  sim>=0.0: n  21  G 0.96  C 0.61  D 0.64  K 0.89  F 0.88  M1 0.32  cover 0.78 width 2.69
+  ligand  sim>=0.4: n  56  G 0.65  C 0.39  D 0.43  K 0.36  F 0.35  M1 0.40  cover 0.98 width 2.71
+  ligand  sim>=0.6: n  61  G 1.33  C 0.77  D 0.52  K 0.64  F 0.46  M1 0.86  cover 0.92 width 2.72
+  ligand  sim>=0.8: n  35  G 1.56  C 1.09  D 0.86  K 1.02  F 0.76  M1 1.16  cover 0.86 width 2.72

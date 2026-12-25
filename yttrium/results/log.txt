@@ -1,0 +1,95 @@
+ligands with Y and Ho: 120 | used: 120 | {}
+
+== noise ==
+Y-Ho: n 120 median -0.140  mean |y-median| 0.171 | listed range n 11: med|obs| 0.48 med noise 0.135 share |obs|<=noise 0.09 | repeat n 14 sigma 0.073 ideal MAE 0.059
+Y-La: n 113 median +0.620  mean |y-median| 0.573 | listed range n 13: med|obs| 1.24 med noise 0.141 share |obs|<=noise 0.00 | repeat n 18 sigma 0.084 ideal MAE 0.067
+Y-Gd: n 119 median +0.020  mean |y-median| 0.224 | listed range n 13: med|obs| 0.20 med noise 0.122 share |obs|<=noise 0.46 | repeat n 15 sigma 0.052 ideal MAE 0.042
+Y-Lu: n 115 median -0.280  mean |y-median| 0.330 | listed range n 11: med|obs| 0.41 med noise 0.141 share |obs|<=noise 0.09 | repeat n 11 sigma 0.073 ideal MAE 0.059
+
+structure groups 120 | clusters 75 | largest cluster 16
+
+== ligand split, Y-Ho, n 120 ==
+  G: MAE 0.173  medAE 0.103  n 120  direction 0.00 (n=61)
+  C: MAE 0.109  medAE 0.070  n 120  direction 0.87 (n=61)
+  D: MAE 0.107  medAE 0.060  n 120  direction 0.90 (n=61)
+  K: MAE 0.124  medAE 0.070  n 120  direction 0.84 (n=61)
+  F: MAE 0.109  medAE 0.063  n 120  direction 0.89 (n=61)
+  R: MAE 0.128  medAE 0.084  n 120  direction 0.75 (n=61)
+  I: MAE 0.228  medAE 0.140  n 117  direction 0.37 (n=59)
+   D-F -0.002 [-0.013, +0.009] (relative -2%) | G-F +0.064 [+0.037, +0.091] (relative +37%) | G-D +0.066 [+0.036, +0.095] (relative +38%) | G-C +0.064 [+0.032, +0.096] (relative +37%)
+
+== ligand split, Y-La, n 113 ==
+  G: MAE 0.579  medAE 0.440  n 113  direction 0.00 (n=102)
+  C: MAE 0.439  medAE 0.343  n 113  direction 0.76 (n=102)
+  D: MAE 0.436  medAE 0.293  n 113  direction 0.75 (n=102)
+  K: MAE 0.439  medAE 0.273  n 113  direction 0.84 (n=102)
+  F: MAE 0.377  medAE 0.267  n 113  direction 0.90 (n=102)
+   D-F +0.059 [+0.004, +0.115] (relative +14%) | G-F +0.202 [+0.128, +0.281] (relative +35%) | G-D +0.144 [+0.066, +0.221] (relative +25%) | G-C +0.140 [+0.059, +0.224] (relative +24%)
+
+== ligand split, Y-Gd, n 119 ==
+  G: MAE 0.226  medAE 0.165  n 119  direction 0.00 (n=78)
+  C: MAE 0.225  medAE 0.140  n 119  direction 0.42 (n=78)
+  D: MAE 0.218  medAE 0.157  n 119  direction 0.68 (n=78)
+  K: MAE 0.206  medAE 0.120  n 119  direction 0.63 (n=78)
+  F: MAE 0.197  medAE 0.138  n 119  direction 0.67 (n=78)
+  R: MAE 0.215  medAE 0.135  n 119  direction 0.72 (n=78)
+   D-F +0.021 [-0.004, +0.045] (relative +10%) | G-F +0.029 [+0.005, +0.053] (relative +13%) | G-D +0.008 [-0.019, +0.036] (relative +3%) | G-C +0.001 [-0.027, +0.028] (relative +1%)
+
+== ligand split, Y-Lu, n 115 ==
+  G: MAE 0.331  medAE 0.193  n 115  direction 0.00 (n=79)
+  C: MAE 0.222  medAE 0.132  n 115  direction 0.80 (n=79)
+  D: MAE 0.207  medAE 0.113  n 115  direction 0.85 (n=79)
+  K: MAE 0.281  medAE 0.160  n 115  direction 0.75 (n=79)
+  F: MAE 0.221  medAE 0.137  n 115  direction 0.90 (n=79)
+  R: MAE 0.184  medAE 0.119  n 115  direction 0.78 (n=79)
+   D-F -0.014 [-0.041, +0.013] (relative -7%) | G-F +0.110 [+0.056, +0.164] (relative +33%) | G-D +0.124 [+0.066, +0.182] (relative +37%) | G-C +0.109 [+0.045, +0.173] (relative +33%)
+
+== cluster split, Y-Ho, n 120 ==
+  G: MAE 0.178  medAE 0.095  n 120  direction 0.00 (n=59)
+  C: MAE 0.112  medAE 0.077  n 120  direction 0.83 (n=59)
+  D: MAE 0.110  medAE 0.066  n 120  direction 0.86 (n=59)
+  K: MAE 0.135  medAE 0.090  n 120  direction 0.83 (n=59)
+  F: MAE 0.108  medAE 0.074  n 120  direction 0.90 (n=59)
+  R: MAE 0.132  medAE 0.085  n 120  direction 0.75 (n=59)
+  I: MAE 0.228  medAE 0.140  n 117  direction 0.37 (n=57)
+   D-F +0.001 [-0.011, +0.012] (relative +1%) | G-F +0.069 [+0.022, +0.121] (relative +39%) | G-D +0.068 [+0.022, +0.115] (relative +38%) | G-C +0.065 [+0.019, +0.113] (relative +37%)
+
+== cluster split, Y-La, n 113 ==
+  G: MAE 0.599  medAE 0.442  n 113  direction 0.00 (n=103)
+  C: MAE 0.455  medAE 0.310  n 113  direction 0.70 (n=103)
+  D: MAE 0.454  medAE 0.342  n 113  direction 0.75 (n=103)
+  K: MAE 0.450  medAE 0.280  n 113  direction 0.77 (n=103)
+  F: MAE 0.395  medAE 0.286  n 113  direction 0.87 (n=103)
+   D-F +0.059 [+0.008, +0.120] (relative +13%) | G-F +0.203 [+0.110, +0.283] (relative +34%) | G-D +0.144 [+0.037, +0.237] (relative +24%) | G-C +0.143 [+0.051, +0.228] (relative +24%)
+
+== cluster split, Y-Gd, n 119 ==
+  G: MAE 0.226  medAE 0.167  n 119  direction 0.00 (n=77)
+  C: MAE 0.234  medAE 0.140  n 119  direction 0.52 (n=77)
+  D: MAE 0.244  medAE 0.185  n 119  direction 0.62 (n=77)
+  K: MAE 0.220  medAE 0.160  n 119  direction 0.64 (n=77)
+  F: MAE 0.217  medAE 0.150  n 119  direction 0.70 (n=77)
+  R: MAE 0.215  medAE 0.134  n 119  direction 0.69 (n=77)
+   G-F +0.010 [-0.014, +0.038] (relative +4%) | G-F +0.010 [-0.014, +0.039] (relative +4%) | G-D -0.018 [-0.048, +0.019] (relative -8%) | G-C -0.007 [-0.039, +0.031] (relative -3%)
+
+== cluster split, Y-Lu, n 115 ==
+  G: MAE 0.335  medAE 0.203  n 115  direction 0.00 (n=79)
+  C: MAE 0.260  medAE 0.158  n 115  direction 0.82 (n=79)
+  D: MAE 0.217  medAE 0.114  n 115  direction 0.86 (n=79)
+  K: MAE 0.252  medAE 0.150  n 115  direction 0.75 (n=79)
+  F: MAE 0.221  medAE 0.126  n 115  direction 0.86 (n=79)
+  R: MAE 0.183  medAE 0.117  n 115  direction 0.80 (n=79)
+   D-F -0.005 [-0.034, +0.034] (relative -2%) | G-F +0.114 [+0.047, +0.174] (relative +34%) | G-D +0.118 [+0.040, +0.190] (relative +35%) | G-C +0.075 [+0.020, +0.141] (relative +22%)
+
+== nearest lanthanide to Y (ligands with >=10 Ln; ties split) ==
+{'La': 7.0, 'Ce': 7.5, 'Pr': 10.0, 'Nd': 5.0, 'Sm': 6.0, 'Eu': 13.5, 'Gd': 11.0, 'Tb': 27.0, 'Dy': 7.5, 'Ho': 8.3, 'Er': 5.3, 'Tm': 3.3, 'Yb': 2.0, 'Lu': 3.5}
+
+== Y-Ho by ligand class (n>=5) ==
+  Carboxylic acids hydroxy                           n  22 median -0.09 IQR [-0.11 -0.07]
+  Carboxylic acids diacids                           n  18 median -0.06 IQR [-0.09 -0.02]
+  EDTA and derivatives                               n  17 median -0.57 IQR [-0.73 -0.48]
+  Amino Acids                                        n   8 median -0.59 IQR [-0.66 -0.23]
+  cyclic ketones                                     n   8 median -0.15 IQR [-0.18 -0.13]
+  Naphtols                                           n   7 median -0.24 IQR [-0.27 -0.19]
+  NTA and derivatives                                n   6 median -0.27 IQR [-0.35 -0.16]
+  Carboxylic acids                                   n   6 median -0.05 IQR [-0.1  -0.01]
+  Iminodiacetic acid and derivatives                 n   5 median -0.19 IQR [-0.19 -0.17]

@@ -1,0 +1,9 @@
+name,smiles,La,Nd,Lu,I_medium,source_doi
+macropa,OC(=O)c1cccc(CN2CCOCCOCCN(Cc3cccc(C(=O)O)n3)CCOCCOCC2)n1,14.99,14.36,8.25,0.1 M KCl,10.1021/jacs.0c05217
+macrodipa,OC(=O)c1cccc(CN2CCOCCN(Cc3cccc(C(=O)O)n3)CCOCCOCCOCC2)n1,12.19,12.25,10.64,0.1 M KCl,10.1021/jacs.0c05217
+macrotripa,OC(=O)c1cccc(CN2CCOCCN(Cc3cccc(C(=O)O)n3)CCOCCN(Cc3cccc(C(=O)O)n3)CCOCC2)n1,12.57,12.25,11.90,0.1 M KCl,10.1021/jacs.0c05217
+OxyMepa,CN(CCOCCN(C)Cc1cccc(C(=O)O)n1)Cc1cccc(C(=O)O)n1,9.93,11.49,12.21,0.1 M KCl,10.1021/acs.inorgchem.0c00372
+Oxyaapa,OC(=O)CN(CCOCCN(CC(=O)O)Cc1cccc(C(=O)O)n1)Cc1cccc(C(=O)O)n1,19.06,19.77,21.49,0.1 M KCl,10.1021/acs.inorgchem.0c00372
+aapa,OC(=O)CN(CCOCCOCCN(CC(=O)O)Cc1cccc(C(=O)O)n1)Cc1cccc(C(=O)O)n1,18.21,18.68,15.28,0.1 M KCl,10.1039/d6sc00975a
+BZmacropa,OC(=O)c1cccc(CN2CCOc3ccccc3OCCN(Cc3cccc(C(=O)O)n3)CCOCCOCC2)n1,13.45,12.62,6.69,0.1 M KCl,10.1038/s42004-025-01565-4
+octapa,OC(=O)CN(CCN(CC(=O)O)Cc1cccc(C(=O)O)n1)Cc1cccc(C(=O)O)n1,20.13,,20.49,0.15 M NaCl,10.1021/ic502966m

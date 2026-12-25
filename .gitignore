@@ -1,0 +1,5 @@
+__pycache__/
+data/extracted/
+data/processed/
+*.xlsx
+liu2022_flagged.csv

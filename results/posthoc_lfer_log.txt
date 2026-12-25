@@ -1,0 +1,7 @@
+ligands: 225 | structure groups: 220 | conflicting cells dropped: 2
+[ligand] n 169  ratio_La mean 0.660 median 0.480  ratio_Nd mean 0.639 median 0.451  F mean 0.545 median 0.353  M1F mean 0.484 median 0.328
+   F - ratio_Nd: -0.094 [-0.200, +0.007]
+   ratio_Nd - M1F: +0.155 [+0.069, +0.244]
+[cluster] n 169  ratio_La mean 0.700 median 0.479  ratio_Nd mean 0.662 median 0.448  F mean 0.636 median 0.428  M1F mean 0.559 median 0.383
+   F - ratio_Nd: -0.026 [-0.117, +0.087]
+   ratio_Nd - M1F: +0.103 [+0.022, +0.178]

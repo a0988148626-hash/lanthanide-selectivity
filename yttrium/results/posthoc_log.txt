@@ -1,0 +1,10 @@
+ligands with Y and Ho: 120 | used: 120 | {}
+amine N=0: n  78 median -0.09 IQR [-0.15 -0.04]
+amine N=1: n  15 median -0.20 IQR [-0.36 -0.18]
+amine N=2: n  23 median -0.57 IQR [-0.72 -0.48]
+amine N=3+: n   4 median -0.50 IQR [-0.63 -0.33]
+cluster split, amine-count median only: MAE 0.110
+Carboxylic acids hydroxy                 n  22 G 0.061 C 0.035 D 0.047 F 0.050
+Carboxylic acids diacids                 n  18 G 0.128 C 0.091 D 0.108 F 0.118
+EDTA and derivatives                     n  17 G 0.474 C 0.134 D 0.141 F 0.121
+Amino Acids                              n   8 G 0.384 C 0.261 D 0.243 F 0.267

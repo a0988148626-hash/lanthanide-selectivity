@@ -1,0 +1,74 @@
+ligands: 225 | structure groups: 220 | conflicting cells dropped: 2
+seed 0 done
+seed 1 done
+seed 2 done
+seed 3 done
+seed 4 done
+seed 5 done
+seed 6 done
+seed 7 done
+seed 8 done
+seed 9 done
+
+== primary endpoints (MAE, log units; improvement = B_median - method) ==
+
+[A adjacent] ligands 219, groups 214
+  B_median  MAE 0.124
+  B_mean    MAE 0.129 | improvement -0.005  95% [-0.009, -0.002]
+  RF        MAE 0.091 | improvement +0.034  95% [+0.026, +0.042]
+  NN1       MAE 0.119 | improvement +0.005  95% [-0.006, +0.018]
+  NN5       MAE 0.101 | improvement +0.023  95% [+0.016, +0.030]
+
+[B La-Lu] ligands 173, groups 170
+  B_median  MAE 1.107
+  B_mean    MAE 1.177 | improvement -0.071  95% [-0.130, -0.010]
+  RF        MAE 0.538 | improvement +0.569  95% [+0.426, +0.719]
+  NN1       MAE 0.721 | improvement +0.385  95% [+0.221, +0.555]
+  NN5       MAE 0.659 | improvement +0.447  95% [+0.297, +0.604]
+
+== per pair: n, median |obs|, MAE, sign accuracy where |obs|>=0.1 ==
+  La-Ce: n 145 med 0.31 | MAE B 0.210 RF 0.137 NN1 0.204 | sign(n=128) B 0.99 RF 0.99
+  Ce-Pr: n 141 med 0.20 | MAE B 0.134 RF 0.088 NN1 0.119 | sign(n=114) B 0.99 RF 0.99
+  Pr-Nd: n 184 med 0.11 | MAE B 0.093 RF 0.074 NN1 0.095 | sign(n=98) B 0.98 RF 0.98
+  Nd-Sm: n 200 med 0.19 | MAE B 0.177 RF 0.107 NN1 0.152 | sign(n=146) B 1.00 RF 1.00
+  Sm-Eu: n 183 med 0.07 | MAE B 0.100 RF 0.084 NN1 0.108 | sign(n=67) B 0.90 RF 0.91
+  Eu-Gd: n 186 med 0.07 | MAE B 0.086 RF 0.078 NN1 0.103 | sign(n=68) B 0.71 RF 0.85
+  Gd-Tb: n 190 med 0.12 | MAE B 0.163 RF 0.113 NN1 0.165 | sign(n=118) B 0.74 RF 0.81
+  Tb-Dy: n 185 med 0.07 | MAE B 0.112 RF 0.076 NN1 0.107 | sign(n=65) B 0.85 RF 0.83
+  Dy-Ho: n 184 med 0.06 | MAE B 0.092 RF 0.071 NN1 0.083 | sign(n=60) B 0.82 RF 0.88
+  Ho-Er: n 185 med 0.07 | MAE B 0.103 RF 0.079 NN1 0.111 | sign(n=75) B 0.84 RF 0.84
+  Er-Tm: n 177 med 0.07 | MAE B 0.104 RF 0.071 NN1 0.099 | sign(n=66) B 0.91 RF 0.95
+  Tm-Yb: n 176 med 0.08 | MAE B 0.087 RF 0.069 NN1 0.102 | sign(n=73) B 0.92 RF 0.96
+  Yb-Lu: n 174 med 0.04 | MAE B 0.086 RF 0.085 NN1 0.119 | sign(n=51) B 0.73 RF 0.73
+  La-Nd: n 192 med 0.53 | MAE B 0.394 RF 0.217 NN1 0.296 | sign(n=180) B 0.99 RF 0.99
+  La-Gd: n 192 med 0.71 | MAE B 0.605 RF 0.303 NN1 0.441 | sign(n=182) B 0.99 RF 0.99
+  La-Lu: n 173 med 1.08 | MAE B 1.107 RF 0.538 NN1 0.721 | sign(n=156) B 0.95 RF 0.95
+  Nd-Dy: n 197 med 0.37 | MAE B 0.490 RF 0.292 NN1 0.437 | sign(n=169) B 0.79 RF 0.84
+  Gd-Lu: n 185 med 0.38 | MAE B 0.598 RF 0.325 NN1 0.443 | sign(n=161) B 0.75 RF 0.81
+
+== by ligand class (descriptive) ==
+[A adjacent]
+  EDTA and derivatives                          n  47 B 0.197 RF 0.120
+  Carboxylic acids hydroxy                      n  27 B 0.067 RF 0.048
+  Carboxylic acids diacids                      n  24 B 0.068 RF 0.047
+  Amino Acids                                   n  15 B 0.136 RF 0.127
+  NTA and derivatives                           n  12 B 0.085 RF 0.073
+  Carboxylic acids                              n  12 B 0.083 RF 0.046
+  cyclic ketones                                n  11 B 0.066 RF 0.053
+[B La-Lu]
+  EDTA and derivatives                          n  41 B 2.243 RF 0.694
+  Carboxylic acids hydroxy                      n  22 B 0.378 RF 0.204
+  Carboxylic acids diacids                      n  18 B 0.593 RF 0.284
+  Amino Acids                                   n  12 B 1.180 RF 0.675
+  Carboxylic acids                              n  11 B 1.016 RF 0.316
+  cyclic ketones                                n   9 B 0.492 RF 0.381
+  Aza macrocycles with carboxylic acids         n   8 B 1.570 RF 1.118
+
+== direct log K1 model, rows 2745 ==
+  random rows    R2 0.998  MAE 0.14 | derived delta MAE: adjacent 0.129, La-Lu 0.465
+  unseen ligand  R2 0.844  MAE 1.60 | derived delta MAE: adjacent 0.096, La-Lu 0.595
+
+spot check:
+  Nitrilotriacetic acid (NTA) O=C(O)CN(CC(=O)O)CC(=O)O {'La': 10.47, 'Gd': 11.35, 'Lu': 12.32}
+  Ethylenedinitrilotetraacetic acid (EDTA) O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CC(=O)O {'La': 15.36, 'Gd': 17.35, 'Lu': 19.74}
+  Diethylenetrinitrilopentaacetic acid (DTPA) O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CCN(CC(=O)O)CC(=O)O {'La': 19.49, 'Gd': 22.39, 'Lu': 22.46}

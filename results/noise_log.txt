@@ -1,0 +1,47 @@
+ligands: 225 | structure groups: 220 | conflicting cells dropped: 2
+values used: 2745 | with a listed range: 326 (12%)
+half-range quartiles: [0.03 0.08 0.1  0.2 ] | exactly 0: 7
+
+== method 1: both values have a listed range ==
+pair    n_all | n_range  med|obs|  med noise  share |obs|<=noise
+La-Ce   145 |   18   0.24     0.141     0.28
+Ce-Pr   141 |   15   0.27     0.104     0.20
+Pr-Nd   184 |   20   0.15     0.121     0.35
+Nd-Sm   200 |   20   0.29     0.092     0.20
+Sm-Eu   183 |   19   0.10     0.120     0.42
+Eu-Gd   186 |   22   0.07     0.113     0.77
+Gd-Tb   190 |   18   0.13     0.105     0.33
+Tb-Dy   185 |   19   0.09     0.104     0.53
+Dy-Ho   184 |   19   0.06     0.120     0.63
+Ho-Er   185 |   20   0.09     0.124     0.50
+Er-Tm   177 |   18   0.14     0.110     0.39
+Tm-Yb   176 |   19   0.09     0.095     0.47
+Yb-Lu   174 |   20   0.10     0.102     0.70
+La-Nd   192 |   19   0.42     0.102     0.16
+La-Gd   192 |   20   0.92     0.121     0.15
+La-Lu   173 |   18   1.68     0.178     0.06
+Nd-Dy   197 |   19   0.57     0.081     0.05
+Gd-Lu   185 |   19   0.44     0.103     0.16
+
+== method 2: same ligand, two condition groups (|dT|<=5, different I) ==
+pair   ligands  med|diff|  p90|diff|  sign flip (|obs|>=0.1)
+La-Ce    19      0.050     0.174     0.00 (n=17)
+Ce-Pr    19      0.040     0.082     0.00 (n=14)
+Pr-Nd    24      0.050     0.121     0.00 (n=9)
+Nd-Sm    28      0.030     0.083     0.00 (n=17)
+Sm-Eu    26      0.050     0.098     0.00 (n=8)
+Eu-Gd    24      0.040     0.104     0.09 (n=11)
+Gd-Tb    22      0.050     0.174     0.00 (n=10)
+Tb-Dy    21      0.030     0.180     0.00 (n=7)
+Dy-Ho    23      0.060     0.114     0.43 (n=7)
+Ho-Er    26      0.030     0.105     0.11 (n=9)
+Er-Tm    22      0.045     0.147     0.00 (n=9)
+Tm-Yb    19      0.020     0.156     0.00 (n=8)
+Yb-Lu    20      0.040     0.091     0.00 (n=5)
+La-Nd    27      0.050     0.212     0.00 (n=24)
+La-Gd    29      0.090     0.292     0.00 (n=27)
+La-Lu    19      0.080     0.374     0.00 (n=18)
+Nd-Dy    23      0.040     0.168     0.00 (n=18)
+Gd-Lu    18      0.075     0.175     0.00 (n=16)
+pooled adjacent: n 293, median |diff| 0.040 -> sigma(delta) ~ 0.042, ideal-model MAE ~ 0.034
+pooled La-Lu: n 19, median |diff| 0.080 -> sigma(delta) ~ 0.084, ideal-model MAE ~ 0.067

@@ -1,0 +1,23 @@
+ligands: 225 | structure groups: 220 | conflicting cells dropped: 2
+macropa C26H36N4O8
+macrodipa C26H36N4O8
+macrotripa C33H42N6O9
+OxyMepa C20H26N4O5
+Oxyaapa C22H26N4O9
+aapa C24H30N4O10
+BZmacropa C30H36N4O8
+octapa C20H22N4O8
+
+training ligands with La-Lu: 173 | F 90% interval half-width 1.27
+ligand      sim   obs           G         D         K         F        M1       M1F  ratio_La  ratio_Nd
+macropa     0.46 -6.74     +1.07     +0.35     +0.90     +0.59     -1.53     +0.06     +3.47     +1.17
+macrodipa   0.46 -1.55     +1.07     +0.35     +0.90     +0.59     +0.04     +0.07     +2.82     +1.59
+macrotripa  0.47 -0.67     +1.07     +1.58     +0.90     +2.31     -0.82     +1.14     +2.91     +1.21
+OxyMepa     0.47 +2.28     +1.07     +1.63     +1.52     +2.54     +3.44     +2.78     +2.30     +3.00
+Oxyaapa     0.56 +2.43     +1.07     +1.67     +1.88     +2.34     +1.51     +2.05     +4.41     +3.19
+aapa        0.55 -2.93     +1.07     +1.64     +1.88     +2.55     +0.97     +2.05     +4.21     +2.81
+BZmacropa   0.38 -6.76     +1.07     +0.49     +0.90     +1.00     -1.98     +0.40     +3.11     +0.75
+octapa      0.61 +0.36     +1.07     +2.97     +1.92     +3.17      +nan      +nan     +4.66      +nan
+MAE all (n=8): G 3.41  D 3.39  K 3.38  F 3.61  ratio_La 5.18
+MAE with La-Nd (n=7): G 3.80  D 3.50  K 3.63  F 3.72  M1 2.53  M1F 3.32  ratio_La 5.31  ratio_Nd 3.95
+interval covers 2/8
